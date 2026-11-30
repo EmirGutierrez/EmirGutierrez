@@ -2,13 +2,15 @@
 
 ### Desarrollador de software enfocado en aplicaciones web
 
-Construyo soluciones web para problemas reales, desde interfaces claras hasta la integración con servicios y bases de datos. He trabajado en proyectos de comercio electrónico y sistemas de gestión con funcionalidades de ventas, inventario, CRM y agendas.
+He participado en proyectos de comercio electrónico y sistemas de gestión como CRM, inventario y citas. Colaboro en frontend y backend: construyo interfaces y servicios, valido e importo datos, conecto bases de datos y apoyo con pruebas automatizadas.
 
-## Tecnologías con las que he trabajado
+## Lenguajes y tecnologías
 
-- **Frontend:** TypeScript, JavaScript, React, Next.js, HTML y CSS
-- **Backend:** Java, Spring Boot, Node.js, Express y PHP
-- **Datos y herramientas:** PostgreSQL, SQL, Docker, Git, GitHub y GitHub Actions
+- **Lenguajes:** TypeScript, JavaScript, Java, Python y PHP
+- **Frontend:** React, Next.js, Vue.js, HTML y CSS
+- **Backend:** Spring Boot, Node.js, Express y Laravel
+- **Bases de datos:** PostgreSQL, MySQL y MariaDB; consultas y migraciones SQL
+- **Herramientas:** Git, GitHub, Docker y GitHub Actions
 
 ## Proyectos destacados
 
