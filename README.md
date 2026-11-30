@@ -1,19 +1,19 @@
 # Hola, soy Emir 👋
 
-Desarrollador de software enfocado en aplicaciones web y soluciones para procesos reales. Me gusta construir interfaces claras, conectar servicios y mejorar funcionalidades con atención al detalle.
+### Desarrollador de software enfocado en aplicaciones web
 
-## Experiencia práctica
-He contribuido en aplicaciones de gestión y comercio, con funcionalidades de CRM, inventario, ventas y agendas. También colaboro mediante issues, pull requests y mejoras incrementales.
+Construyo soluciones web para problemas reales, desde interfaces claras hasta la integración con servicios y bases de datos. He trabajado en proyectos de comercio electrónico y sistemas de gestión con funcionalidades de ventas, inventario, CRM y agendas.
 
-## Tecnologías
-- **Frontend:** JavaScript, TypeScript, React, Next.js, HTML y CSS
-- **Backend:** Node.js, Express y PHP
-- **Datos:** PostgreSQL y bases de datos relacionales
-- **Herramientas:** Git y GitHub
+## Tecnologías con las que he trabajado
+
+- **Frontend:** TypeScript, JavaScript, React, Next.js, HTML y CSS
+- **Backend:** Java, Spring Boot, Node.js, Express y PHP
+- **Datos y herramientas:** PostgreSQL, SQL, Docker, Git, GitHub y GitHub Actions
 
 ## Proyectos destacados
-- [GuitarLA](https://github.com/EmirGutierrez/guitar) — catálogo y carrito de compras con Next.js, React y TypeScript.
-- [AutoMatch2025](https://github.com/EmirGutierrez/AutoMatch2025) — aplicación web con servicios de Express y PostgreSQL.
-- [Cine Async Resiliente](https://github.com/EmirGutierrez/Cine-Async-Resiliente) — proyecto web construido con TypeScript y Vite.
 
-Estoy enfocado en seguir creando software útil, mantenible y fácil de usar.
+- **[NEXO Commerce](https://github.com/EmirGutierrez/nexo-e-commerce)** — proyecto colaborativo de comercio electrónico full stack. Next.js, TypeScript, Spring Boot, Java y PostgreSQL; incluye catálogo, carrito, checkout de prueba y panel de administración.
+- **[ByteMarket](https://github.com/EmirGutierrez/ByteMarket)** — tienda frontend de hardware con Next.js, React y TypeScript; catálogo con filtros, carrito persistente y diseño adaptable.
+- **[GuitarLA](https://github.com/EmirGutierrez/guitar)** — tienda en línea con catálogo y carrito de compras, desarrollada con Next.js, React y TypeScript.
+
+Me interesa seguir creando software útil, mantenible y fácil de usar, y aprender con cada proyecto.
